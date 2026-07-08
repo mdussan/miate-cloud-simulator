@@ -10,9 +10,9 @@
 
 | Item | Link |
 |---|---|
-| Live service URL | `https://<your-account>.shinyapps.io/miate-cloud-simulator/` |
-| GitHub repository | `https://github.com/<you>/miate-cloud-simulator` |
-| Grader demo login | `grader@harvard.edu` / `cloud2026` |
+| Live service URL | https://miate.shinyapps.io/miate-cloud-simulator/ |
+| GitHub repository | https://github.com/mdussan/miate-cloud-simulator |
+| TA demo login | `grader@harvard.edu` / `cloud2026` |
 
 ---
 
@@ -116,9 +116,36 @@ configured on account 891612541599), single-instance sizing, and
 
 ---
 
-## Notes for the grader
-- **Deliverable #1 (URL):** the `https://<account>.shinyapps.io/miate-cloud-simulator/`
-  link, with a demo login provided above.
+## Deployment evidence (screenshots)
+
+**1. Login screen (public URL live).** The app requires sign in / sign up before
+the dashboard is served — satisfying the "user-facing web app" requirement. The
+address bar shows the public `miate.shinyapps.io` URL.
+
+![Login screen](screenshots/1_login.png)
+
+**2. Panel 7 after login, with the global linking variables.** Once
+authenticated, the full integrated dashboard is available; the shared Adoption /
+Active-Users sliders drive Panels 7, 10, and the Executive Summary.
+
+![Panel 7 after login](screenshots/2_panel7.png)
+
+**3. shinyapps.io dashboard — application "Running".** Confirms the app is hosted
+on Posit's managed cloud (AWS-equivalent managed hosting) with a live, public,
+HTTPS endpoint.
+
+![shinyapps.io running](screenshots/3_shinyapps_running.png)
+
+**4. GitHub repository.** Source, README, requirements, and deployment config are
+version-controlled and public — satisfying the "GitHub sync" requirement.
+
+![GitHub repository](screenshots/4_github.png)
+
+---
+
+## Notes for the TA
+- **Deliverable #1 (URL):** https://miate.shinyapps.io/miate-cloud-simulator/
+  with a demo login provided above.
 - **Deliverable #2 (GitHub):** repo with `app.R`, `R/`, `modules/`, `data/`,
   README, and this notes file.
 - **Auth requirement:** satisfied by the login/sign-up gate.
