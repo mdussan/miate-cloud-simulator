@@ -1,0 +1,7 @@
+metric,value
+baseline_compliance_score,82
+baseline_audit_cadence_days,90
+baseline_policy_exceptions,4
+baseline_audit_findings,3
+baseline_security_incidents,1
+baseline_training_completion,92

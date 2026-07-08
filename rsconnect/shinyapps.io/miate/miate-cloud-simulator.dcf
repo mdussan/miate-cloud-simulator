@@ -1,0 +1,10 @@
+name: miate-cloud-simulator
+title:
+username: miate
+account: miate
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17591365
+bundleId: 12235858
+url: https://miate.shinyapps.io/miate-cloud-simulator/
+version: 1
